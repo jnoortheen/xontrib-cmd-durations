@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Archived:** This repository is archived and has been merged into [xontrib-term-integrations](https://github.com/jnoortheen/xontrib-term-integrations). Please use `xontrib-term-integrations` (`xontrib load term_integration`) instead.
+
 ## Overview
 
 <p align="center">

@@ -133,12 +133,17 @@ def notify_user(hist, readable: str):
     if is_app_window_focused():
         return
 
+    import sys
+    title = str(cmd)
+    message = f'{"Failed" if rtn else "Done"} in {readable}'
+    print(f'\033]9;{title} -> {message}\007')
+    return
     from notifypy import Notify
 
     noti = Notify()
     noti.application_name = xsh.shell.prompt_formatter(NOTIFICATION_APP_NAME)
-    noti.title = str(f"{cmd}")
-    noti.message = f'{"Failed" if rtn else "Done"} in {readable}'
+    noti.title = title
+    noti.message = message
     noti.send()
 
 
